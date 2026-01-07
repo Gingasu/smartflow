@@ -1,0 +1,10 @@
+streamlit
+pandas
+folium
+streamlit-folium
+fpdf2
+requests
+numpy
+plotly
+xlsxwriter
+openpyxl
